@@ -2,7 +2,7 @@
 
 local executable
 local package
-if [[ "$1" == *@* ]]; then
+if [[ "$1" == [^@]*@* ]]; then
   executable=${1%%@*}
   package=${1#*@}
 else

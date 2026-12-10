@@ -5,8 +5,9 @@ This plugin will inform the user if some dependencies missing and show instructi
 Now is supported:
 * Debian, Ubuntu and other deb based
 * Arch and derivatives
-* Nodejs
-* Zsh plugins
+* Homebrew (macOS)
+* Nodejs (npm)
+* Python (pip)
 
 
 ### How to use from plugins
@@ -19,7 +20,9 @@ Add to your plugin some of these instructions
 # or one element if the name of binary file equal to the package name
 DEPENDENCES_ARCH+=( node@nodejs ) 
 DEPENDENCES_DEBIAN+=( node@nodejs )
+DEPENDENCES_BREW+=( node@node )
 DEPENDENCES_NPM+=( cli-md )
+DEPENDENCES_PIP+=( pygments )
 ```
 
 ## Installation
